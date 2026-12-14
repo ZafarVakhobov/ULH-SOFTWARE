@@ -1,0 +1,20 @@
+<Window x:Class="ULH.Desktop.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Uzbek Latin Helper v.2.0.1" Height="650" Width="940" MinHeight="560" MinWidth="800" Background="{DynamicResource WindowBrush}" Foreground="{DynamicResource TextBrush}" WindowStartupLocation="CenterScreen">
+  <Grid Margin="26">
+    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <DockPanel Grid.Row="0" LastChildFill="True">
+      <Border Width="48" Height="48" CornerRadius="15" Background="#29293A" DockPanel.Dock="Left" Margin="0,0,14,0"><TextBlock Text="ULH" FontWeight="Bold" FontSize="16" Foreground="#55C8F0" HorizontalAlignment="Center" VerticalAlignment="Center"/></Border>
+      <StackPanel><TextBlock Text="Uzbek Latin Helper" FontSize="25" FontWeight="Bold"/><TextBlock Text="Version 2.0.1 · Smart Uzbek alphabet assistant" Foreground="#A8A8B5" Margin="0,3,0,0"/></StackPanel>
+      <Border Background="#173C35" CornerRadius="12" Padding="12,6" HorizontalAlignment="Right" VerticalAlignment="Center"><TextBlock Text="● READY" Foreground="#45D6A7" FontWeight="SemiBold"/></Border>
+    </DockPanel>
+    <TextBlock Grid.Row="1" Text="TEXT CONVERTER" Foreground="#55C8F0" FontWeight="Bold" Margin="0,28,0,12"/>
+    <Grid Grid.Row="2">
+      <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="18"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+      <Border Grid.Column="0" Background="{DynamicResource PanelBrush}" CornerRadius="16" Padding="16"><DockPanel><TextBlock DockPanel.Dock="Top" Text="Original text" FontWeight="SemiBold" Margin="0,0,0,10"/><TextBox x:Name="InputText" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" Background="Transparent" Foreground="White" BorderThickness="0" FontSize="16"/></DockPanel></Border>
+      <Border Grid.Column="2" Background="{DynamicResource PanelBrush}" CornerRadius="16" Padding="16"><DockPanel><TextBlock DockPanel.Dock="Top" Text="New Uzbek Latin alphabet" FontWeight="SemiBold" Margin="0,0,0,10"/><TextBox x:Name="OutputText" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" Background="Transparent" Foreground="#78D8B6" BorderThickness="0" FontSize="16"/></DockPanel></Border>
+    </Grid>
+    <StackPanel Grid.Row="3" Margin="0,18,0,0">
+      <WrapPanel HorizontalAlignment="Center"><Button Content="Convert text" Click="Convert_Click" Background="#25AEE2" Foreground="White" BorderThickness="0" Padding="25,11" FontWeight="Bold" Margin="0,0,10,0"/><Button Content="Copy result" Click="Copy_Click" Padding="20,10"/><Button Content="Upload Office file" Click="Upload_Click" Padding="20,10" Margin="10,0,0,0"/></WrapPanel>
+      <DockPanel Margin="0,22,0,0"><StackPanel DockPanel.Dock="Left"><TextBlock Text="Zafar Vakhobov  ✓" Foreground="#6D9BFF" FontWeight="Bold"/><TextBlock Text="Developer" Foreground="#A8A8B5" FontSize="11"/></StackPanel><StackPanel Orientation="Horizontal" HorizontalAlignment="Right"><TextBlock Text="Website" Foreground="#55C8F0" Margin="0,0,16,0" Cursor="Hand"/><TextBlock Text="Telegram" Foreground="#55C8F0" Margin="0,0,16,0" Cursor="Hand"/><TextBlock Text="Instagram" Foreground="#55C8F0" Cursor="Hand"/></StackPanel></DockPanel>
+    </StackPanel>
+  </Grid>
+</Window>

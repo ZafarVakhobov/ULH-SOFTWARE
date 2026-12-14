@@ -1,0 +1,10 @@
+{
+  "Theme": "System",
+  "TypingReplacementEnabled": true,
+  "ClipboardMonitoringEnabled": true,
+  "ClipboardPreviewMode": "Smart",
+  "ClipboardHistoryLimit": 50,
+  "StartWithWindows": false,
+  "ShowReplacementTooltip": true,
+  "ConservativeLanguageDetection": true
+}
